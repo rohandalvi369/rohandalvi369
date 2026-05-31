@@ -91,7 +91,6 @@ const rohan = {
 {
   "portfolio": "https://portfoli-10p.pages.dev",
   "github":    "https://github.com/rohandalvi369",
-  "location":  "Mumbai, Maharashtra, India"
 }
 ```
 
